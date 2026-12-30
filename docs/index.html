@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#06142d">
-<meta name="description" content="Explore a simulated satellite pass, test a quantum key, and inspect the evidence behind the result.">
+<meta name="description" content="Watch the three-minute Q-Orbit film, then explore the satellite simulation and its research evidence.">
 <title>Q-Orbit · Satellite quantum key distribution</title>
 <link rel="icon" href="./icon.svg"><link rel="stylesheet" href="./design.css">
+<link rel="stylesheet" href="./screening.css"><meta property="og:image" content="https://gaand1999.github.io/Q-Orbit-/q-orbit-poster-v3.jpg">
 <script defer src="./three.js"></script><script defer src="./texture.js"></script><script defer src="./grid.js"></script><script defer src="./predict.js"></script>
-<script defer src="./stations.js"></script><script defer src="./copy.js"></script><script defer src="./orbit.js"></script><script defer src="./board.js"></script><script defer src="./guard.js"></script><script defer src="./evidence.js"></script><script defer src="./review.js"></script><script defer src="./app.js"></script>
+<script defer src="./stations.js"></script><script defer src="./copy.js"></script><script defer src="./orbit.js"></script><script defer src="./board.js"></script><script defer src="./guard.js"></script><script defer src="./evidence.js"></script><script defer src="./review.js"></script><script defer src="./screening.js"></script><script defer src="./app.js?film=3"></script>
 </head>
 <body>
 <div id="sky" aria-hidden="true"></div>
@@ -20,4 +21,19 @@
 </main>
 <footer></footer>
 <dialog id="explain"></dialog>
+<dialog id="film-room" aria-labelledby="film-heading" aria-describedby="film-audio">
+  <div class="film-head">
+    <div><h2 id="film-heading"></h2><p id="film-audio"></p></div>
+    <button id="film-close" class="round" type="button" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+  </div>
+  <div class="film-screen" dir="ltr">
+    <video id="film-player" controls playsinline preload="none" width="1920" height="1080"></video>
+    <button id="film-play" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6 20 12 7 19.4Z" fill="currentColor" stroke="currentColor"/></svg></button>
+  </div>
+  <div class="film-foot">
+    <a id="film-file" href="./q-orbit-film-v3.mp4" download="Q-Orbit-Research-Film.mp4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span></span></a>
+    <button id="film-start" type="button" class="main" data-do="lab"></button>
+  </div>
+  <p id="film-error" role="alert" hidden></p>
+</dialog>
 </body></html>

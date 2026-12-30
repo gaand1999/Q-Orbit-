@@ -40,7 +40,8 @@ function foot(){
 }
 function opening(){
  return `<article class="hero">${kicker('subject')}<h1>${t('title1')}<br><em>${t('title2')}</em></h1>
- <p class="lead">${t('impactIntro')}</p><div class="actions">${btn('lab',icon('play')+t('start'),'main')}${btn('rpimpact',icon('info')+t('impactLink'),'ghost')}</div></article>`
+ <p class="lead">${t('impactIntro')}</p>${Screening.invitation(lang)}
+ <div class="film-research">${btn('rpimpact',icon('info')+t('impactLink'),'ghost')}</div></article>`
 }
 function toggles(){
  let off=cases.indexOf(id);
@@ -198,3 +199,4 @@ window.addEventListener('hashchange',()=>{
 });
 routeReview();
 paint()
+Screening.connect()

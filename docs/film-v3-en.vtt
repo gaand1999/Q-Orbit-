@@ -1,0 +1,289 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.278 line:12% position:50% size:96% align:center
+In this simulation, a satellite
+
+2
+00:00:02.278 --> 00:00:04.719 line:12% position:50% size:96% align:center
+signal reaches Earth. Yet changing
+
+3
+00:00:04.719 --> 00:00:07.160 line:12% position:50% size:96% align:center
+two conditions leaves no key bits.
+
+4
+00:00:07.170 --> 00:00:11.295 line:12% position:50% size:96% align:center
+Why? Meet Q-Orbit, a research project
+
+5
+00:00:11.295 --> 00:00:14.990 line:12% position:50% size:96% align:center
+that lets us explore the answer.
+
+6
+00:00:15.000 --> 00:00:17.186 line:12% position:50% size:96% align:center
+A satellite sends weak pulses
+
+7
+00:00:17.186 --> 00:00:19.373 line:12% position:50% size:96% align:center
+of light to a ground station.
+
+8
+00:00:19.373 --> 00:00:22.160 line:12% position:50% size:96% align:center
+The goal is a shared key for encryption.
+
+9
+00:00:22.170 --> 00:00:24.586 line:12% position:50% size:96% align:center
+Q-Orbit studies how errors,
+
+10
+00:00:24.586 --> 00:00:27.320 line:12% position:50% size:96% align:center
+background light, and collection
+
+11
+00:00:27.320 --> 00:00:29.990 line:12% position:50% size:96% align:center
+time affect the model's result.
+
+12
+00:00:30.000 --> 00:00:32.387 line:12% position:50% size:96% align:center
+A key is a string of zeros and ones.
+
+13
+00:00:32.387 --> 00:00:34.723 line:12% position:50% size:96% align:center
+The model calculates how many could
+
+14
+00:00:34.723 --> 00:00:37.160 line:12% position:50% size:96% align:center
+remain after its required deductions.
+
+15
+00:00:37.170 --> 00:00:41.157 line:12% position:50% size:96% align:center
+That is why receiving a signal alone does
+
+16
+00:00:41.157 --> 00:00:44.990 line:12% position:50% size:96% align:center
+not tell us whether enough bits remain.
+
+17
+00:00:45.000 --> 00:00:47.406 line:12% position:50% size:96% align:center
+Let's try four recorded cases.
+
+18
+00:00:47.406 --> 00:00:49.636 line:12% position:50% size:96% align:center
+We keep the same collection
+
+19
+00:00:49.636 --> 00:00:52.160 line:12% position:50% size:96% align:center
+time and change only two inputs.
+
+20
+00:00:52.170 --> 00:00:54.367 line:12% position:50% size:96% align:center
+One is the error level.
+
+21
+00:00:54.367 --> 00:00:57.146 line:12% position:50% size:96% align:center
+The other is the chance of extra
+
+22
+00:00:57.146 --> 00:00:59.990 line:12% position:50% size:96% align:center
+counts, such as background light.
+
+23
+00:01:00.000 --> 00:01:02.015 line:12% position:50% size:96% align:center
+At the start, more than six
+
+24
+00:01:02.015 --> 00:01:04.243 line:12% position:50% size:96% align:center
+thousand candidate bits remain.
+
+25
+00:01:04.243 --> 00:01:07.160 line:12% position:50% size:96% align:center
+Raise the error level, and the number falls.
+
+26
+00:01:07.170 --> 00:01:09.371 line:12% position:50% size:96% align:center
+Raise extra counts instead,
+
+27
+00:01:09.371 --> 00:01:12.036 line:12% position:50% size:96% align:center
+and it falls further. Each separate
+
+28
+00:01:12.036 --> 00:01:14.990 line:12% position:50% size:96% align:center
+change still leaves some candidate bits.
+
+29
+00:01:15.000 --> 00:01:17.368 line:12% position:50% size:96% align:center
+Now change both inputs together.
+
+30
+00:01:17.368 --> 00:01:19.351 line:12% position:50% size:96% align:center
+In this recorded example,
+
+31
+00:01:19.351 --> 00:01:22.160 line:12% position:50% size:96% align:center
+the whole candidate length reaches zero.
+
+32
+00:01:22.170 --> 00:01:24.933 line:12% position:50% size:96% align:center
+The lesson is simple. Conditions that look
+
+33
+00:01:24.933 --> 00:01:27.696 line:12% position:50% size:96% align:center
+acceptable separately can give a different
+
+34
+00:01:27.696 --> 00:01:29.990 line:12% position:50% size:96% align:center
+result when they change together.
+
+35
+00:01:30.000 --> 00:01:32.068 line:12% position:50% size:96% align:center
+Collection time matters too.
+
+36
+00:01:32.068 --> 00:01:34.455 line:12% position:50% size:96% align:center
+A longer interval can collect more
+
+37
+00:01:34.455 --> 00:01:37.160 line:12% position:50% size:96% align:center
+useful light, and more background light.
+
+38
+00:01:37.170 --> 00:01:39.795 line:12% position:50% size:96% align:center
+In the tested grid, a shorter interval
+
+39
+00:01:39.795 --> 00:01:42.473 line:12% position:50% size:96% align:center
+gave more positive cases. At a separate
+
+40
+00:01:42.473 --> 00:01:44.990 line:12% position:50% size:96% align:center
+reference point, it left fewer bits.
+
+41
+00:01:45.000 --> 00:01:47.235 line:12% position:50% size:96% align:center
+These are theoretical results. Q-Orbit
+
+42
+00:01:47.235 --> 00:01:49.606 line:12% position:50% size:96% align:center
+keeps the inputs and recorded comparisons
+
+43
+00:01:49.606 --> 00:01:52.160 line:12% position:50% size:96% align:center
+available so judges can inspect the evidence.
+
+44
+00:01:52.170 --> 00:01:54.868 line:12% position:50% size:96% align:center
+Real devices and satellite links still
+
+45
+00:01:54.868 --> 00:01:57.292 line:12% position:50% size:96% align:center
+need physical tests. A simulation
+
+46
+00:01:57.292 --> 00:01:59.990 line:12% position:50% size:96% align:center
+alone cannot establish their security.
+
+47
+00:02:00.000 --> 00:02:01.457 line:12% position:50% size:96% align:center
+An experimental AI layer
+
+48
+00:02:01.457 --> 00:02:03.122 line:12% position:50% size:96% align:center
+estimates the model's result.
+
+49
+00:02:03.122 --> 00:02:05.162 line:12% position:50% size:96% align:center
+When nearby examples disagree, a guard
+
+50
+00:02:05.162 --> 00:02:07.160 line:12% position:50% size:96% align:center
+refers the case for numerical review.
+
+51
+00:02:07.170 --> 00:02:09.839 line:12% position:50% size:96% align:center
+Its tests measure agreement with
+
+52
+00:02:09.839 --> 00:02:12.507 line:12% position:50% size:96% align:center
+the simulator. They do not prove
+
+53
+00:02:12.507 --> 00:02:14.990 line:12% position:50% size:96% align:center
+performance on real hardware.
+
+54
+00:02:15.000 --> 00:02:16.980 line:12% position:50% size:96% align:center
+The Saudi view explores illustrative
+
+55
+00:02:16.980 --> 00:02:18.833 line:12% position:50% size:96% align:center
+satellite positions above Riyadh,
+
+56
+00:02:18.833 --> 00:02:20.433 line:12% position:50% size:96% align:center
+Jeddah, and Tabuk. It helps
+
+57
+00:02:20.433 --> 00:02:22.160 line:12% position:50% size:96% align:center
+explain the planning question.
+
+58
+00:02:22.170 --> 00:02:24.977 line:12% position:50% size:96% align:center
+Choosing a real station would also need local
+
+59
+00:02:24.977 --> 00:02:27.684 line:12% position:50% size:96% align:center
+weather, terrain, and optical measurements.
+
+60
+00:02:27.684 --> 00:02:29.990 line:12% position:50% size:96% align:center
+These views are not a site ranking.
+
+61
+00:02:30.000 --> 00:02:32.001 line:12% position:50% size:96% align:center
+Now it is the judge's turn.
+
+62
+00:02:32.001 --> 00:02:34.949 line:12% position:50% size:96% align:center
+Predict what will happen, change a condition,
+
+63
+00:02:34.949 --> 00:02:37.160 line:12% position:50% size:96% align:center
+and compare the stored results.
+
+64
+00:02:37.170 --> 00:02:40.075 line:12% position:50% size:96% align:center
+An Arduino display can show the simulated
+
+65
+00:02:40.075 --> 00:02:42.253 line:12% position:50% size:96% align:center
+outcome on a physical model,
+
+66
+00:02:42.253 --> 00:02:44.990 line:12% position:50% size:96% align:center
+making the research easier to explain.
+
+67
+00:02:45.000 --> 00:02:47.620 line:12% position:50% size:96% align:center
+Q-Orbit makes a difficult question
+
+68
+00:02:47.620 --> 00:02:50.006 line:12% position:50% size:96% align:center
+easier to see and investigate.
+
+69
+00:02:50.006 --> 00:02:52.160 line:12% position:50% size:96% align:center
+When is the signal enough?
+
+70
+00:02:52.170 --> 00:02:54.698 line:12% position:50% size:96% align:center
+Open the interactive experience.
+
+71
+00:02:54.698 --> 00:02:57.285 line:12% position:50% size:96% align:center
+Try the comparison. Then ask what
+
+72
+00:02:57.285 --> 00:02:59.990 line:12% position:50% size:96% align:center
+the next experiment should measure.
